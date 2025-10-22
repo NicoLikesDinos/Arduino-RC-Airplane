@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "radio_link.h": "c",
+        "dual_shock_5.h": "c"
+    }
+}
