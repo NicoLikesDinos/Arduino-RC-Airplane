@@ -1,3 +1,6 @@
 [submodule "lib/RF24"]
 	path = lib/RF24
 	url = https://github.com/nRF24/RF24/
+[submodule "lib/USB_Host_Shield_Library_2.0"]
+	path = lib/USB_Host_Shield_Library_2.0
+	url = https://github.com/felis/USB_Host_Shield_2.0
